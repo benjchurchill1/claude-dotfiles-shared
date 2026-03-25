@@ -1,0 +1,6 @@
+*.backup.*
+.DS_Store
+skills/*/node_modules/
+skills/*/.venv/
+__pycache__/
+*.pyc
